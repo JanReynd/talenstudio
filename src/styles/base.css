@@ -1,0 +1,90 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  background: var(--background);
+  color: var(--ink);
+  font: 400 15px/1.5 var(--font);
+}
+body,
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1,
+h2,
+h3 {
+  color: var(--mg-blauw);
+  line-height: 1.2;
+}
+h1 {
+  font-size: clamp(27px, 3vw, 34px);
+  font-weight: 500;
+}
+h2 {
+  font-size: 23px;
+  font-weight: 600;
+}
+h3 {
+  font-size: 17px;
+  font-weight: 600;
+}
+main {
+  max-width: var(--page);
+  margin: auto;
+  padding: 28px 4% 58px;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+input,
+select {
+  min-height: 40px;
+  padding: 0 11px;
+  background: var(--paper);
+  border: 1px solid var(--mg-blauw-3);
+  border-radius: 10px;
+}
+:focus-visible {
+  outline: 3px solid var(--mg-blauw-2);
+  outline-offset: 2px;
+}
+.icon {
+  flex: none;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 42px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--mg-blauw);
+  color: var(--mg-wit);
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+}
+.button:hover {
+  background: var(--mg-blauw-2);
+}
+.button-light {
+  background: var(--mg-blauw-4);
+  color: var(--mg-blauw);
+}
+.button-light:hover {
+  background: var(--mg-blauw-3);
+}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

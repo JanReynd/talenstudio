@@ -1,0 +1,74 @@
+.tile {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--paper);
+  border: 1px solid var(--mg-blauw-4);
+  border-radius: var(--round);
+  transition: border-color 0.15s;
+}
+.tile:has(a:hover) {
+  border-color: var(--mg-blauw);
+}
+.tile a {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  color: inherit;
+  text-decoration: none;
+  border-radius: inherit;
+  outline-offset: -3px;
+}
+.tile-art {
+  height: 123px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  color: var(--mg-blauw);
+}
+.tile-art img {
+  height: 123px;
+  width: 100%;
+  padding: 5px;
+  object-fit: contain;
+}
+.tile-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  padding: 17px;
+  overflow-wrap: anywhere;
+}
+.tile h3 {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 18px;
+}
+.tile p {
+  font-size: 14px;
+}
+.tile-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 6px;
+  font-size: 12px;
+}
+.tag {
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: var(--soft);
+  color: var(--mg-blauw);
+  font-weight: 500;
+}
+.tile-later .tile-art > * {
+  opacity: 0.55;
+}
+.tile-later .tag {
+  background: none;
+  border: 1px solid var(--mg-blauw-3);
+}

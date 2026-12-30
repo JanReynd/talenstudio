@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "categories": [
+    "Klasmanagement",
+    "Evaluatie",
+    "Lesmateriaal",
+    "Administratie",
+    "Hulpmiddelen"
+  ],
+  "years": [
+    "5DA",
+    "6DA"
+  ],
+  "tiles": [
+    {
+      "id": "nederlands-5da",
+      "title": "Nederlands 5DA",
+      "description": "Open de leerlingenwebsite met beide semesters.",
+      "category": "Lesmateriaal",
+      "subject": "nl",
+      "year": "5DA",
+      "target": {
+        "kind": "link",
+        "url": "https://janreynd.github.io/Nederlands5DA/",
+        "newTab": true
+      },
+      "art": "boek",
+      "color": "#ffd2c6",
+      "tags": []
+    },
+    {
+      "id": "nederlands-6da",
+      "title": "Nederlands 6DA",
+      "description": "Open de leerlingenwebsite met beide semesters.",
+      "category": "Lesmateriaal",
+      "subject": "nl",
+      "year": "6DA",
+      "target": {
+        "kind": "link",
+        "url": "https://janreynd.github.io/Nederlands6DA/",
+        "newTab": true
+      },
+      "art": "stapel",
+      "color": "#c7e1ff",
+      "tags": []
+    },
+    {
+      "id": "spreekrubric",
+      "title": "Spreekrubric",
+      "description": "Beoordeel een presentatie en bewaar scores en feedback.",
+      "category": "Evaluatie",
+      "subject": "all",
+      "year": "all",
+      "target": {
+        "kind": "tool",
+        "tool": "rubric"
+      },
+      "art": "microfoon",
+      "color": "#d9d4ff",
+      "tags": []
+    },
+    {
+      "id": "groepsmaker",
+      "title": "Groepsmaker",
+      "description": "Stel duo’s of groepen samen en verdeel de rollen.",
+      "category": "Klasmanagement",
+      "subject": "all",
+      "year": "all",
+      "target": {
+        "kind": "tool",
+        "tool": "groups"
+      },
+      "art": "debat",
+      "color": "#ffdf9a",
+      "tags": []
+    },
+    {
+      "id": "naamkiezer",
+      "title": "Naamkiezer",
+      "description": "Geef iedereen een beurt zonder namen te herhalen.",
+      "category": "Klasmanagement",
+      "subject": "all",
+      "year": "all",
+      "target": {
+        "kind": "tool",
+        "tool": "picker"
+      },
+      "art": "brein",
+      "color": "#bce9dd",
+      "tags": []
+    },
+    {
+      "id": "examenplanner",
+      "title": "Examenplanner",
+      "description": "Plan de voorbereiding, gesprekken en pauzes.",
+      "category": "Administratie",
+      "subject": "all",
+      "year": "all",
+      "target": {
+        "kind": "tool",
+        "tool": "exam"
+      },
+      "art": "tijd",
+      "color": "#ffd2c6",
+      "tags": []
+    },
+    {
+      "id": "klaslijsten",
+      "title": "Klaslijsten",
+      "description": "Beheer leerlingen, niveaus en aanwezigheden.",
+      "category": "Klasmanagement",
+      "subject": "all",
+      "year": "all",
+      "target": {
+        "kind": "tool",
+        "tool": "lists"
+      },
+      "art": "binder",
+      "color": "#c7e1ff",
+      "tags": []
+    },
+    {
+      "id": "spreekvolgorde",
+      "title": "Spreekvolgorde",
+      "description": "Loten, herschikken en afvinken per klas.",
+      "category": "Klasmanagement",
+      "subject": "all",
+      "year": "all",
+      "target": {
+        "kind": "tool",
+        "tool": "order"
+      },
+      "art": "present",
+      "color": "#ffd9ed",
+      "tags": []
+    },
+    {
+      "id": "doorschuiven",
+      "title": "Doorschuiven",
+      "description": "Laat leerlingen elke ronde met een andere partner praten.",
+      "category": "Klasmanagement",
+      "subject": "all",
+      "year": "all",
+      "target": {
+        "kind": "tool",
+        "tool": "rotate"
+      },
+      "art": "taal",
+      "color": "#c9edfa",
+      "tags": []
+    },
+    {
+      "id": "spreektimer",
+      "title": "Spreektimer",
+      "description": "Toon de tijd per fase op het klasbord.",
+      "category": "Hulpmiddelen",
+      "subject": "all",
+      "year": "all",
+      "target": {
+        "kind": "tool",
+        "tool": "timer"
+      },
+      "art": "Timer",
+      "color": "#e3edac",
+      "tags": []
+    },
+    {
+      "id": "punten-omrekenen",
+      "title": "Punten omrekenen",
+      "description": "Reken een reeks resultaten om naar een nieuw totaal.",
+      "category": "Evaluatie",
+      "subject": "all",
+      "year": "all",
+      "target": {
+        "kind": "tool",
+        "tool": "points"
+      },
+      "art": "Calculator",
+      "color": "#d9d4ff",
+      "tags": []
+    },
+    {
+      "id": "qr-code",
+      "title": "QR-code",
+      "description": "Deel een online les via het klasbord.",
+      "category": "Hulpmiddelen",
+      "subject": "all",
+      "year": "all",
+      "target": {
+        "kind": "tool",
+        "tool": "qr"
+      },
+      "art": "QrCode",
+      "color": "#ffdf9a",
+      "tags": []
+    }
+  ]
+}

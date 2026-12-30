@@ -1,0 +1,19 @@
+.komt {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  padding: 72px 20px;
+  text-align: center;
+  background: var(--paper);
+  border: 1px solid var(--mg-blauw-4);
+  border-radius: var(--round);
+}
+.komt .icon {
+  color: var(--mg-blauw);
+}
+.komt p {
+  max-width: 52ch;
+}
+.komt .button {
+  margin-top: 10px;
+}

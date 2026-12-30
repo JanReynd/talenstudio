@@ -1,0 +1,21 @@
+/* Huisstijl Mariagaarde secundair (handboek, augustus 2026). */
+:root {
+  --mg-blauw: #1e3282;
+  --mg-blauw-2: #5a6eaa;
+  --mg-blauw-3: #8c96c8;
+  --mg-blauw-4: #c8c8e6;
+  --mg-grijs: #323232;
+  --mg-wit: #ffffff;
+
+  --ink: var(--mg-grijs);
+  --paper: var(--mg-wit);
+  /* Lichtste blauwtint op 25 % en 40 % */
+  --background: #f1f1f9;
+  --soft: #e9e9f5;
+  /* Enkel voor foutmeldingen */
+  --fout: #a33a32;
+
+  --round: 16px;
+  --page: 1330px;
+  --font: 'Rubik Variable', system-ui, 'Segoe UI', sans-serif;
+}
